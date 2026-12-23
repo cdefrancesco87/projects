@@ -1,0 +1,17 @@
+{
+  "slug": "ghq-mobile",
+  "title": "Good Habits Quest",
+  "summary": "Offline habit tracker for Android and iOS that turns habits and goals into a light role-playing game: no account, no server, all data on the phone. Defined and directed end to end, built with Claude Code and Claude Design.",
+  "url": "",
+  "readme": "README.md",
+  "tags": [
+    "React Native",
+    "Expo",
+    "TypeScript",
+    "SQLite",
+    "Drizzle ORM",
+    "Zustand",
+    "Jest"
+  ],
+  "year": 2026
+}
