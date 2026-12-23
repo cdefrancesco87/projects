@@ -1,0 +1,19 @@
+{
+  "slug": "cdframes-it",
+  "title": "cdframes.it",
+  "summary": "Bilingual portfolio site for a photographer: static Astro pages, content from Sanity, a contact form on Cloudflare Workers with Turnstile, all on free plans and with no visitor data stored.",
+  "url": "https://cdframes.it",
+  "image": "logo.svg",
+  "imageDark": "logo-dark.svg",
+  "imageAlt": "cdframes.it logo: the letters C and D inside two offset frames",
+  "readme": "README.md",
+  "tags": [
+    "Astro",
+    "Sanity",
+    "Cloudflare Workers",
+    "TypeScript",
+    "Tailwind CSS",
+    "Playwright"
+  ],
+  "year": 2026
+}
